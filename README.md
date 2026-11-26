@@ -1,5 +1,7 @@
 # todo-plus-skill
 
+[![skills.sh installs](https://shieldcn.dev/skills/installs/amodhakal/todo-plus-skill/todo-plus.svg)](https://www.skills.sh/amodhakal/todo-plus-skill)
+
 An Agent Skill that teaches AI agents the file format of [vscode-todo-plus](https://github.com/fabiospampinato/vscode-todo-plus).
 
 ## Install
